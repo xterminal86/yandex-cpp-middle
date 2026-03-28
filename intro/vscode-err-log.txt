@@ -1,0 +1,170 @@
+[631 ms] Dev Containers 0.447.0 in VS Code 1.111.0 (ce099c1ed25d9eb3076c11e4a280f3eb52b4fbeb).
+[626 ms] Start: Resolving Remote
+[745 ms] Setting up container for folder or workspace: h:\Sources\C++\windows\yandex-cpp-middle.git
+[746 ms] Context: desktop-linux
+[757 ms] Start: Run: wsl -l -v
+[993 ms] Start: Run: wsl -d docker-desktop -e /bin/sh -c echo ~
+[1390 ms] Start: Run: wsl -d docker-desktop -e /bin/sh -c cd '/root' && /bin/sh
+[1446 ms] Start: Run in host: id -un
+[1742 ms] root
+[1743 ms] 
+[1744 ms] Start: Run in host:  (command -v getent >/dev/null 2>&1 && getent passwd 'root' || grep -E '^root|^[^:]*:[^:]*:root:' /etc/passwd || true)
+[1759 ms] Start: Run in host: echo ~
+[1762 ms] /root
+[1762 ms] 
+[1764 ms] Start: Run in host: test -f '/root/.vscode-server/cli/servers/Stable-ce099c1ed25d9eb3076c11e4a280f3eb52b4fbeb/server/node'
+[1767 ms] 
+[1767 ms] 
+[1767 ms] Exit code 1
+[1772 ms] Start: Run in host: test -f '/root/.vscode/cli/servers/Stable-ce099c1ed25d9eb3076c11e4a280f3eb52b4fbeb/server/node'
+[1775 ms] 
+[1776 ms] 
+[1776 ms] Exit code 1
+[1777 ms] Start: Run in host: test -f '/root/.vscode-server/bin/ce099c1ed25d9eb3076c11e4a280f3eb52b4fbeb/node'
+[1780 ms] 
+[1780 ms] 
+[1781 ms] Exit code 1
+[1781 ms] Start: Run in host: test -f '/root/.vscode-remote-containers/bin/ce099c1ed25d9eb3076c11e4a280f3eb52b4fbeb/node'
+[1784 ms] 
+[1784 ms] 
+[1785 ms] Exit code 1
+[1787 ms] Start: Run in host: uname -s
+[1793 ms] Linux
+[1793 ms] 
+[1794 ms] Start: Run in host: uname -m
+[1798 ms] x86_64
+[1798 ms] 
+[1799 ms] Start: Run in host: (cat /etc/os-release || cat /usr/lib/os-release) 2>/dev/null
+[1805 ms] PRETTY_NAME="Docker Desktop"
+[1806 ms] 
+[1809 ms] Start: Downloading VS Code Server
+[1809 ms] ce099c1ed25d9eb3076c11e4a280f3eb52b4fbeb linux-x64 stable
+[1812 ms] URL: https://update.code.visualstudio.com/commit:ce099c1ed25d9eb3076c11e4a280f3eb52b4fbeb/server-linux-x64/stable
+[1812 ms] Path: C:\Users\Nick\AppData\Local\Temp\vsch\serverCache\ce099c1ed25d9eb3076c11e4a280f3eb52b4fbeb\vscode-server-linux-x64.tar.gz
+[25578 ms] Start: Installing VS Code Server
+[25579 ms] Start: Run in host: mkdir -p /root/.vscode-remote-containers/bin/ce099c1ed25d9eb3076c11e4a280f3eb52b4fbeb_1774714084911
+[25583 ms] 
+[25584 ms] 
+[25586 ms] Start: Run in host: (dd iflag=fullblock bs=8192 count=15085; dd iflag=fullblock bs=6656 count=1) | tar --no-same-owner -x -C /root/.vscode-remote-containers/bin/ce099c1ed25d9eb3076c11e4a280f3eb52b4fbeb_1774714084911
+[26531 ms] tar: write error: No space left on device
+[26534 ms] 
+[26539 ms] 
+[26539 ms] Exit code 1
+[26543 ms] Start: Run in host: rm -rf /root/.vscode-remote-containers/bin/ce099c1ed25d9eb3076c11e4a280f3eb52b4fbeb_1774714084911
+[26663 ms] Could not connect to WSL.
+[26664 ms] Command in host failed: (dd iflag=fullblock bs=8192 count=15085; dd iflag=fullblock bs=6656 count=1) | tar --no-same-owner -x -C /root/.vscode-remote-containers/bin/ce099c1ed25d9eb3076c11e4a280f3eb52b4fbeb_1774714084911
+[26664 ms] tar: write error: No space left on device
+[26676 ms] Start: Check Docker is running
+[26677 ms] Start: Run: docker version
+[30791 ms] Client:
+ Version:           29.2.1
+ API version:       1.53
+[30792 ms]  Go version:        go1.25.6
+ Git commit:        a5c7197
+ Built:             Mon Feb  2 17:20:16 2026
+ OS/Arch:           windows/amd64
+ Context:           desktop-linux
+
+Server: Docker Desktop 4.64.0 (221278)
+ Engine:
+  Version:          29.2.1
+  API version:      1.53 (minimum version 1.44)
+  Go version:       go1.25.6
+  Git commit:       6bc6209
+  Built:            Mon Feb  2 17:17:24 2026
+  OS/Arch:          linux/amd64
+  Experimental:     false
+ containerd:
+  Version:          v2.2.1
+  GitCommit:        dea7da592f5d1d2b7755e3a161be07f43fad8f75
+ runc:
+  Version:          1.3.4
+  GitCommit:        v1.3.4-0-gd6d73eb8
+ docker-init:
+  Version:          0.19.0
+  GitCommit:        de40ad0
+[30877 ms] Start: Run: docker volume ls -q
+[31247 ms] Start: Run: docker ps -q -a --filter label=vsch.local.folder=h:\Sources\C++\windows\yandex-cpp-middle.git --filter label=vsch.quality=stable
+[31620 ms] Start: Run: docker ps -q -a --filter label=devcontainer.local_folder=h:\Sources\C++\windows\yandex-cpp-middle.git --filter label=devcontainer.config_file=h:\Sources\C++\windows\yandex-cpp-middle.git\.devcontainer\devcontainer.json
+[32063 ms] Start: Run: docker ps -q -a --filter label=devcontainer.local_folder=h:\Sources\C++\windows\yandex-cpp-middle.git
+[32511 ms] Start: Run: docker ps -q -a --filter label=devcontainer.local_folder=h:\Sources\C++\windows\yandex-cpp-middle.git
+[32894 ms] Running Dev Containers CLI:   up --user-data-folder c:\Users\Nick\AppData\Roaming\Code\User\globalStorage\ms-vscode-remote.remote-containers\data --container-session-data-folder /tmp/devcontainers-c74a988e-b66f-4b50-a3cd-68643bd54a681774714050007 --workspace-folder h:\Sources\C++\windows\yandex-cpp-middle.git --workspace-mount-consistency cached --gpu-availability detect --id-label devcontainer.local_folder=h:\Sources\C++\windows\yandex-cpp-middle.git --id-label devcontainer.config_file=h:\Sources\C++\windows\yandex-cpp-middle.git\.devcontainer\devcontainer.json --log-level debug --log-format json --config h:\Sources\C++\windows\yandex-cpp-middle.git\.devcontainer\devcontainer.json --default-user-env-probe loginInteractiveShell --mount type=volume,source=vscode,target=/vscode,external=true --skip-post-create --update-remote-user-uid-default on --mount-workspace-git-root --terminal-columns 84 --terminal-rows 14 --include-configuration --include-merged-configuration
+[32932 ms] ProxyResolver#loadSystemCertificates count (33ms)
+[32943 ms] ProxyResolver#filterExpiredCertificates count filtered
+[32960 ms] Start: Run: C:\Users\Nick\AppData\Local\Programs\Microsoft VS Code\Code.exe c:\Users\Nick\.vscode\extensions\ms-vscode-remote.remote-containers-0.447.0\dist\spec-node\devContainersSpecCLI.js up --user-data-folder c:\Users\Nick\AppData\Roaming\Code\User\globalStorage\ms-vscode-remote.remote-containers\data --container-session-data-folder /tmp/devcontainers-c74a988e-b66f-4b50-a3cd-68643bd54a681774714050007 --workspace-folder h:\Sources\C++\windows\yandex-cpp-middle.git --workspace-mount-consistency cached --gpu-availability detect --id-label devcontainer.local_folder=h:\Sources\C++\windows\yandex-cpp-middle.git --id-label devcontainer.config_file=h:\Sources\C++\windows\yandex-cpp-middle.git\.devcontainer\devcontainer.json --log-level debug --log-format json --config h:\Sources\C++\windows\yandex-cpp-middle.git\.devcontainer\devcontainer.json --default-user-env-probe loginInteractiveShell --mount type=volume,source=vscode,target=/vscode,external=true --skip-post-create --update-remote-user-uid-default on --mount-workspace-git-root --terminal-columns 84 --terminal-rows 14 --include-configuration --include-merged-configuration
+[33817 ms] @devcontainers/cli 0.83.3. Node.js v22.22.0. win32 10.0.19045 x64.
+[33817 ms] Start: Run: docker buildx version
+[34493 ms] github.com/docker/buildx v0.31.1-desktop.1 3d153e82f8d99923062781d390607dabe1679613
+[34493 ms] 
+[34493 ms] Start: Run: docker version --format {{.Server.Version}}
+[35073 ms] 29.2.1
+[35073 ms] 
+[35074 ms] Start: Run: docker -v
+[35361 ms] Start: Resolving Remote
+[35408 ms] Start: Run: git rev-parse --show-cdup
+[35743 ms] Loading 78 extra certificates from C:\Users\Nick\AppData\Local\Temp\vsch\certificates-81c66411a80d6451c90b75cc4896ba8ecf655075dc427aa3d124958dc5f838db.pem.
+[36385 ms] Start: Run: docker ps -q -a --filter label=devcontainer.local_folder=h:\Sources\C++\windows\yandex-cpp-middle.git --filter label=devcontainer.config_file=h:\Sources\C++\windows\yandex-cpp-middle.git\.devcontainer\devcontainer.json
+[36784 ms] Start: Run: docker inspect --type image ubuntu@sha256:79efa276fdefa2ee3911db29b0608f8c0561c347ec3f4d4139980d43b168d991
+[37411 ms] Start: Run: docker buildx build --load --build-arg BUILDKIT_INLINE_CACHE=1 -f C:\Users\Nick\AppData\Local\Temp\devcontainercli\container-features\0.83.3-1774714096731\Dockerfile-with-features -t vsc-yandex-cpp-middle.git-9a3e20ef46d9dd01edb20413729e109fcb44f2e77c8166039bbc82c6633b88ae --target dev_containers_target_stage --build-arg USER_UID= --build-arg USER_GID= --build-arg _DEV_CONTAINERS_BASE_IMAGE=dev_container_auto_added_stage_label h:\Sources\C++\windows\yandex-cpp-middle.git\.devcontainer
+
+[+] Building 5.4s (18/23)                                      docker:desktop-linux
+ => [internal] load build definition from Dockerfile-with-features             0.2s
+ => => transferring dockerfile: 3.49kB                                         0.1s
+ => [internal] load metadata for docker.io/library/ubuntu@sha256:79efa276fdef  2.4s
+ => [auth] library/ubuntu:pull token for registry-1.docker.io                  0.0s
+ => [internal] load .dockerignore                                              0.3s
+ => => transferring context: 2B                                                0.1s
+ => [dev_container_auto_added_stage_label  1/19] FROM docker.io/library/ubunt  0.3s
+ => => resolve docker.io/library/ubuntu@sha256:79efa276fdefa2ee3911db29b0608f  0.2s
+ => CACHED [dev_container_auto_added_stage_label  2/19] RUN apt clean          0.0s
+ => CACHED [dev_container_auto_added_stage_label  3/19] RUN apt update         0.0s
+ => CACHED [dev_container_auto_added_stage_label  4/19] RUN apt install -y py  0.0s
+ => CACHED [dev_container_auto_added_stage_label  5/19] RUN apt install -y li  0.0s
+ => CACHED [dev_container_auto_added_stage_label  6/19] RUN apt install -y cl  0.0s
+ => CACHED [dev_container_auto_added_stage_label  7/19] RUN apt install -y ne  0.0s
+ => CACHED [dev_container_auto_added_stage_label  8/19] RUN apt install -y li  0.0s
+ => CACHED [dev_container_auto_added_stage_label  9/19] RUN apt install -y li  0.0s
+ => CACHED [dev_container_auto_added_stage_label 10/19] RUN apt autoremove -y  0.0s 
+ => CACHED [dev_container_auto_added_stage_label 11/19] RUN ln -fs /usr/bin/g  0.0s
+ => CACHED [dev_container_auto_added_stage_label 12/19] RUN ln -fs /usr/bin/g  0.0s 
+ => CACHED [dev_container_auto_added_stage_label 13/19] RUN printf "\n\n\nRec  0.0s
+ => ERROR [dev_container_auto_added_stage_label 14/19] RUN test -n "" && test  1.1s
+------
+ > [dev_container_auto_added_stage_label 14/19] RUN test -n "" && test -n "" || (pri
+ntf "\n\n\n\tERROR: USER_UID (equal to '') or USER_GID (equal to '') is not set!\n\n
+\n" && exit 1):
+0.920
+0.920
+0.920
+0.920   ERROR: USER_UID (equal to '') or USER_GID (equal to '') is not set!
+0.920
+0.920
+------
+Dockerfile-with-features:47
+--------------------
+  45 |     
+  46 |     RUN printf "\n\n\nReceived args:\n\tUSERNAME=$USERNAME\n\tUSER_UID=$USER_
+UID\n\tUSER_GID=$USER_GID\n"
+  47 | >>> RUN test -n "$USER_UID" && test -n "$USER_GID" || (printf "\n\n\n\tERROR:
+ USER_UID (equal to '$USER_UID') or USER_GID (equal to '$USER_GID') is not set!\n\n\
+n" && exit 1)
+  48 |
+  49 |     # Delete Ubuntu user to avoid "UID/GID is already exists" problems
+--------------------
+ERROR: failed to build: failed to solve: process "/bin/sh -c test -n \"$USER_UID\" &
+& test -n \"$USER_GID\" || (printf \"\\n\\n\\n\\tERROR: USER_UID (equal to '$USER_UI
+D') or USER_GID (equal to '$USER_GID') is not set!\\n\\n\\n\" && exit 1)" did not co
+mplete successfully: exit code: 1
+[48311 ms] Error: Command failed: docker buildx build --load --build-arg BUILDKIT_INLINE_CACHE=1 -f C:\Users\Nick\AppData\Local\Temp\devcontainercli\container-features\0.83.3-1774714096731\Dockerfile-with-features -t vsc-yandex-cpp-middle.git-9a3e20ef46d9dd01edb20413729e109fcb44f2e77c8166039bbc82c6633b88ae --target dev_containers_target_stage --build-arg USER_UID= --build-arg USER_GID= --build-arg _DEV_CONTAINERS_BASE_IMAGE=dev_container_auto_added_stage_label h:\Sources\C++\windows\yandex-cpp-middle.git\.devcontainer
+[48312 ms]     at K9 (c:\Users\Nick\.vscode\extensions\ms-vscode-remote.remote-containers-0.447.0\dist\spec-node\devContainersSpecCLI.js:468:2009)
+[48312 ms]     at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+[48313 ms]     at async vD (c:\Users\Nick\.vscode\extensions\ms-vscode-remote.remote-containers-0.447.0\dist\spec-node\devContainersSpecCLI.js:467:1910)
+[48313 ms]     at async RL (c:\Users\Nick\.vscode\extensions\ms-vscode-remote.remote-containers-0.447.0\dist\spec-node\devContainersSpecCLI.js:467:608)
+[48313 ms]     at async AZ (c:\Users\Nick\.vscode\extensions\ms-vscode-remote.remote-containers-0.447.0\dist\spec-node\devContainersSpecCLI.js:485:3870)
+[48313 ms]     at async uC (c:\Users\Nick\.vscode\extensions\ms-vscode-remote.remote-containers-0.447.0\dist\spec-node\devContainersSpecCLI.js:485:4989)
+[48314 ms]     at async L5 (c:\Users\Nick\.vscode\extensions\ms-vscode-remote.remote-containers-0.447.0\dist\spec-node\devContainersSpecCLI.js:666:205)
+[48314 ms]     at async G5 (c:\Users\Nick\.vscode\extensions\ms-vscode-remote.remote-containers-0.447.0\dist\spec-node\devContainersSpecCLI.js:665:15084)
+[48315 ms]     at async c:\Users\Nick\.vscode\extensions\ms-vscode-remote.remote-containers-0.447.0\dist\spec-node\devContainersSpecCLI.js:485:1188
+[48403 ms] Exit code 1
+[48420 ms] Command failed: C:\Users\Nick\AppData\Local\Programs\Microsoft VS Code\Code.exe c:\Users\Nick\.vscode\extensions\ms-vscode-remote.remote-containers-0.447.0\dist\spec-node\devContainersSpecCLI.js up --user-data-folder c:\Users\Nick\AppData\Roaming\Code\User\globalStorage\ms-vscode-remote.remote-containers\data --container-session-data-folder /tmp/devcontainers-c74a988e-b66f-4b50-a3cd-68643bd54a681774714050007 --workspace-folder h:\Sources\C++\windows\yandex-cpp-middle.git --workspace-mount-consistency cached --gpu-availability detect --id-label devcontainer.local_folder=h:\Sources\C++\windows\yandex-cpp-middle.git --id-label devcontainer.config_file=h:\Sources\C++\windows\yandex-cpp-middle.git\.devcontainer\devcontainer.json --log-level debug --log-format json --config h:\Sources\C++\windows\yandex-cpp-middle.git\.devcontainer\devcontainer.json --default-user-env-probe loginInteractiveShell --mount type=volume,source=vscode,target=/vscode,external=true --skip-post-create --update-remote-user-uid-default on --mount-workspace-git-root --terminal-columns 84 --terminal-rows 14 --include-configuration --include-merged-configuration
+[48421 ms] Exit code 1
